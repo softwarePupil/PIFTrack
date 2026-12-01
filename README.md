@@ -207,15 +207,6 @@ python SCM_demo.py
 ```
 ---
 
-## Tracking Results
-
-| Dataset      | Tracking Results  |
-|--------------|-------------------|
-| VISO         | [Download Link](https://pan.baidu.com/s/1UGs1Q84bjCrKlOOzVbY9lw?pwd=jbff) |
-| AIR-MOT      | [Download Link](https://pan.baidu.com/s/1TyCVcu673NfEQBBqIrFzmQ?pwd=bhuh) |
-| CGSTL        | [Download Link](https://pan.baidu.com/s/1KZ5M1apLl0Keid3brxTODA?pwd=j8gu) |
-| VSMB         | [Download Link](https://pan.baidu.com/s/1zYQaYbUkxu-QJSNHulr3DA?pwd=deu3) |
-
 ## 🛠️ Engineering Notes
 
 - The **detection** component of PIFTrack is developed based on the [MMDetection](https://github.com/open-mmlab/mmdetection) framework.
